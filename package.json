@@ -1,0 +1,7 @@
+{
+  "name": "audio2text-cli",
+  "version": "1.0.0",
+  "description": "CLI helper for Audio To Text AI transcription (https://audio2text.app/)",
+  "homepage": "https://audio2text.app/",
+  "license": "MIT"
+}
